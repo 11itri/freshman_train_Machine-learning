@@ -54,6 +54,6 @@ def predict_images(test_dir, model_path='digit_model.pkl'):
                     print(f"{filename:<30} | {prediction:<10} | {'N/A':<10}")
 
 if __name__ == "__main__":
-    TEST_DIR = 'img_change/checkdata'
+    TEST_DIR = 'in_img'
     MODEL_PATH = 'digit_model.pkl'
     predict_images(TEST_DIR, MODEL_PATH)

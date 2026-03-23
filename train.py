@@ -23,7 +23,7 @@ def train_model(data_dir, model_path='digit_model.pkl'):
     
     print("Training SVM model...")
     # RBFカーネルを使用
-    model = svm.SVC(kernel='rbf', gamma='scale', C=1.0, probability=True)
+    model = svm.SVC(kernel='rbf', gamma='scale', C=10.0, probability=True)
     model.fit(X_train, y_train)
     
     # 評価
@@ -42,6 +42,6 @@ def train_model(data_dir, model_path='digit_model.pkl'):
     print(f"Model saved to {model_path}")
 
 if __name__ == "__main__":
-    DATA_DIR = 'img_change'
+    DATA_DIR = 'pre_number'
     MODEL_PATH = 'digit_model.pkl'
     train_model(DATA_DIR, MODEL_PATH)
