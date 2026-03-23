@@ -23,7 +23,7 @@ def train_model(data_dir, model_path='digit_model.pkl'):
     
     print("Training SVM model...")
     # RBFカーネルを使用
-    model = svm.SVC(kernel='rbf', gamma='scale', C=1.0)
+    model = svm.SVC(kernel='rbf', gamma='scale', C=1.0, probability=True)
     model.fit(X_train, y_train)
     
     # 評価
